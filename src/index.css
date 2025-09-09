@@ -1,0 +1,15 @@
+.card-img{
+  height: 300px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.list-decoration{
+  font-size: 20px;
+  margin-left: 5%;
+}
