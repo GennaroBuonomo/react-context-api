@@ -9,6 +9,8 @@ const ProductsPage = () => {
   const [products, setProducts] = useState([]);
   const {budgetMode} = useBudget();
 
+  const filteredProducts = budgetMode ? products.filter(item => item.price <= 30) : products
+
   useEffect(() => {
     axios.get("https://fakestoreapi.com/products").then((resp) => {
       setProducts(resp.data)
@@ -23,7 +25,7 @@ const ProductsPage = () => {
          <div className="col-12">
            <h1 className="text-center mb-4">Pagina Prodotti</h1>
          </div>
-         {products.map(product => {
+         {filteredProducts.map(product => {
            return (
              <div className="col-md-4" key={product.id}>
                <div className="card mt-4">
