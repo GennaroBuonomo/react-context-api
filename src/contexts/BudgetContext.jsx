@@ -1,11 +1,3 @@
-import
+import { createContext, useState, useContext } from "react";
 
-const BudgetContext = () => {
-  return (
-    <div>
-      
-    </div>
-  )
-}
-
-export default BudgetContext
+const BudgetContext = createContext(); 
