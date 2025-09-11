@@ -3,9 +3,11 @@ import axios from 'axios';
 import { useState, useEffect } from 'react';
 import Header from '../components/Header';
 import { Link } from 'react-router-dom';
+import { useBudget } from '../contexts/BudgetContext';
 
 const ProductsPage = () => {
   const [products, setProducts] = useState([]);
+  const {budgetMode} = useBudget();
 
   useEffect(() => {
     axios.get("https://fakestoreapi.com/products").then((resp) => {
