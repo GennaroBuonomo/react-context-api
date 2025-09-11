@@ -15,6 +15,9 @@ const BudgetProvider = ({children}) => {
   </BudgetContext.Provider>)
 };
 
-const useBadget = () => {
+const useBudget = () => {
   const context = useContext(BudgetContext);
-}
+  return context;
+};
+
+export{ BudgetProvider, useBudget }
