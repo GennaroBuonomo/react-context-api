@@ -1,7 +1,10 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
+import { useBudget } from '../contexts/BudgetContext'
+
 
 const Header = () => {
+  const { budgetMode, toggleBudgetMode } = useBudget();
   return (
   <header>
     <div className="container-fluid">
@@ -19,7 +22,7 @@ const Header = () => {
               <NavLink to="/products" className="text-decoration-none">Prodotti</NavLink>
             </li>
            </ul>
-           <button className="btn btn-primary">Budget Mode</button>
+           <button className="btn btn-primary" onClick={toggleBudgetMode}>{budgetMode ? "Disattiva Modalità Budget" : "Attiva Modalità Budget" }</button>
           </div>
         </div>
       </div>
