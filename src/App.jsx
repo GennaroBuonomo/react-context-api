@@ -6,16 +6,18 @@ import ProductsDetailsPage from './pages/ProductsDetailsPage';
 
 function App() {
   return (
-   <BrowserRouter>
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-      <Route path="/about-us" element={<AboutUs />} />
-      <Route path="/products">
-        <Route index element={<ProductsPage />} />
-        <Route path=":id" element={<ProductsDetailsPage />} />   
-       </Route>      
-    </Routes>
-   </BrowserRouter>
+    <BudgetProvider>
+     <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/about-us" element={<AboutUs />} />
+        <Route path="/products">
+          <Route index element={<ProductsPage />} />
+          <Route path=":id" element={<ProductsDetailsPage />} />   
+         </Route>      
+      </Routes>
+     </BrowserRouter>
+    </BudgetProvider>
   )
   
 }
