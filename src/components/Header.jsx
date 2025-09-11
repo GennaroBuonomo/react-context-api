@@ -7,7 +7,8 @@ const Header = () => {
     <div className="container-fluid">
       <div className="row">
         <div className="col-12">
-          <ul className="list-unstyled d-flex list-decoration">
+          <div className="d-flex justify-content-between py-2 ">
+           <ul className="list-unstyled d-flex list-decoration">
             <li className="me-3">
               <NavLink to="/" className="text-decoration-none">HomePage</NavLink>
             </li>
@@ -17,7 +18,9 @@ const Header = () => {
              <li className="me-3">
               <NavLink to="/products" className="text-decoration-none">Prodotti</NavLink>
             </li>
-          </ul>
+           </ul>
+           <button className="btn btn-primary">Budget Mode</button>
+          </div>
         </div>
       </div>
     </div>

@@ -3,6 +3,7 @@ import HomePage from "./pages/HomePage";
 import AboutUs from "./pages/AboutUs";
 import ProductsPage from "./pages/ProductsPage";
 import ProductsDetailsPage from './pages/ProductsDetailsPage';
+import { BudgetProvider } from './contexts/BudgetContext';
 
 function App() {
   return (
